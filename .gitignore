@@ -1,0 +1,28 @@
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Environment Files
+.env
+.env.*
+
+# Storage State
+storage-state/*.json
+
+# Allure Reports
+allure-results/
+allure-report/
+
+# Logs
+logs/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
